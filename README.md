@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hi, I'm Mohammad Zeeshan 👋
+
+Data Engineer focused on large-scale web scraping and data pipelines.
+
+- 🛠️ **Stack:** Python · Scrapy · Dagster · AWS (S3, Redshift Spectrum) · PostgreSQL
+- 🕷️ **Focus:** anti-bot systems, mobile API interception, fault-tolerant scraping frameworks, pipeline orchestration
+- 🎓 IIT (BHU) Varanasi, B.Tech 2024
+- 💼 Open to Data Engineer / Backend (Python) roles — [LinkedIn](https://www.linkedin.com/in/mdzeeshanahmad/)
 
 <!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zeeCode15&layout=compact&theme=dark) -->
 
